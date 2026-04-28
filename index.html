@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiSolar Hybrid | Investor Relations</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            900: '#0a192f',
+                            800: '#112240',
+                            700: '#233554'
+                        },
+                        slate: {
+                            400: '#8892b0',
+                            300: '#a8b2d1',
+                            100: '#e2e8f0',
+                            50: '#f8fafc'
+                        },
+                        emerald: {
+                            500: '#10b981',
+                            400: '#34d399'
+                        },
+                        solar: {
+                            500: '#f59e0b',
+                            400: '#fbbf24'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc;
+        }
+        .glass-panel {
+            background: rgba(17, 34, 64, 0.85);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+        .metric-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            transition: all 0.3s ease;
+        }
+        .metric-card:hover {
+            box-shadow: 0 10px 30px -10px rgba(10, 25, 47, 0.1);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="text-navy-900 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 glass-panel border-b border-navy-700 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center">
+                    <img src="Logo Hyrbid Energy.png" alt="BiSolar Hybrid Logo" class="h-[67px] w-auto bg-white rounded-md p-1">
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#executive-summary" class="text-slate-300 hover:text-emerald-400 text-sm font-medium transition-colors">Executive Summary</a>
+                    <a href="#problem" class="text-slate-300 hover:text-emerald-400 text-sm font-medium transition-colors">The Problem</a>
+                    <a href="#solution" class="text-slate-300 hover:text-emerald-400 text-sm font-medium transition-colors">Technical Feasibility</a>
+                    <a href="#proof" class="text-slate-300 hover:text-emerald-400 text-sm font-medium transition-colors">Financial Proof</a>
+                    <a href="#esg" class="text-slate-300 hover:text-emerald-400 text-sm font-medium transition-colors">ESG Impact</a>
+                </div>
+                <div class="hidden md:flex">
+                    <a href="#cta" class="bg-emerald-500 hover:bg-emerald-400 text-white px-5 py-2.5 rounded-sm text-sm font-semibold transition-all">
+                        Investor Contact
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Section 1: Executive Summary & Hero Header -->
+    <section id="executive-summary" class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-navy-900 min-h-screen flex items-center">
+        <!-- Background Image with Overlay -->
+        <div class="absolute inset-0 z-0">
+            <!-- Visibility optimized for alignment -->
+            <img src="Hybrid on Seafront 260305A.png" alt="Commercial Rooftop Implementation" class="w-full h-full object-cover opacity-[0.70] object-center">
+            <div class="absolute inset-0 bg-gradient-to-r from-navy-900 via-navy-900/80 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl">
+                <div class="inline-flex items-center space-x-2 bg-navy-800 border border-navy-700 rounded-full px-4 py-1.5 mb-6">
+                    <span class="flex h-2 w-2 rounded-full bg-emerald-500"></span>
+                    <span class="text-xs font-semibold tracking-wider text-slate-300 uppercase">Investment Briefing</span>
+                </div>
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight tracking-tight mb-4">
+                    Redefining Grid Stability:<br> <span class="text-emerald-400">The 24/7 Green Grid.</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-slate-300 font-light mb-8">
+                    The Next Paradigm in Localized Renewable Power Generation.
+                </p>
+                <div class="prose prose-lg text-slate-400 mb-10">
+                    <p>
+                        Targeting the multi-billion dollar decentralized energy sector. The BiSolar Hybrid represents a structural and financial shift from centralized mega-farms to localized, autonomous micro-grids, capturing the massive commercial rooftop and remote infrastructure markets through verifiable Levelized Cost of Energy (LCOE) reductions.
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#proof" class="bg-emerald-500 hover:bg-emerald-400 text-white px-8 py-3.5 rounded-sm font-semibold text-center transition-colors">
+                        View LCOE Data
+                    </a>
+                    <a href="#solution" class="bg-transparent border border-slate-400 hover:border-white text-white px-8 py-3.5 rounded-sm font-semibold text-center transition-colors">
+                        Explore Technology
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: The Problem -->
+    <section id="problem" class="py-24 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h2 class="text-sm font-bold tracking-widest text-solar-500 uppercase mb-3">Market Inefficiency</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-navy-900 mb-6">The Aerodynamic Valley of Death & Toxic Storage.</h3>
+                    <p class="text-slate-600 leading-relaxed mb-6">
+                        The commercial viability of localized wind generation has historically been constrained by fundamental physical limitations. Average urban winds of <strong>3 to 5 m/s</strong> trap legacy wind turbines in dynamic stall.
+                    </p>
+                    <p class="text-slate-600 leading-relaxed">
+                        Physical inertia and negative cogging torque—ranging from <strong>16 to 48 Nm</strong> for a standard 25kW generator—prevent self-starting at low Tip Speed Ratios (TSR). To bridge this intermittency, current market architectures rely heavily on chemically hazardous, weight-restrictive, and capital-intensive Battery Energy Storage Systems (BESS) [1, 12-15].
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="metric-card p-8 rounded-sm border-t-4 border-t-solar-500">
+                        <div class="text-solar-500 mb-4">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                        </div>
+                        <div class="text-3xl font-bold text-navy-900 mb-2">3-5 m/s</div>
+                        <div class="text-sm font-medium text-slate-500 uppercase tracking-wide">Avg Urban Wind Speed</div>
+                        <p class="text-xs text-slate-400 mt-3">Traps legacy turbines in non-generating aerodynamic stall.</p>
+                    </div>
+                    <div class="metric-card p-8 rounded-sm border-t-4 border-t-navy-900">
+                        <div class="text-navy-900 mb-4">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"></path></svg>
+                        </div>
+                        <div class="text-3xl font-bold text-navy-900 mb-2">16-48 Nm</div>
+                        <div class="text-sm font-medium text-slate-500 uppercase tracking-wide">Negative Cogging Torque</div>
+                        <p class="text-xs text-slate-400 mt-3">Magnetic resistance preventing self-startup at low TSR.</p>
+                    </div>
+                    <div class="metric-card p-8 rounded-sm border-t-4 border-t-slate-400 sm:col-span-2">
+                        <div class="text-slate-600 mb-4">
+                            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 002-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                        </div>
+                        <div class="text-xl font-bold text-navy-900 mb-2">High-CAPEX Dependency</div>
+                        <p class="text-sm text-slate-600">Intermittency dictates the requirement for heavy, chemically hazardous Battery Energy Storage Systems (BESS), severely eroding project ROI and roof-loading feasibility.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: The Solution (Technical Feasibility) -->
+    <section id="solution" class="py-24 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-sm font-bold tracking-widest text-emerald-500 uppercase mb-3">Technical Feasibility</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-navy-900 mb-4">Bypassing the Aerodynamic Dead Band</h3>
+                <p class="text-slate-600">The BiSolar Hybrid achieves continuous generation through two strictly integrated hardware pillars, entirely bypassing traditional mechanical fail-points.</p>
+            </div>
+
+            <!-- Pillar 1 -->
+            <div class="mb-24">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="order-2 lg:order-1">
+                        <h4 class="text-2xl font-bold text-navy-900 mb-4">Pillar 1: Radical Vertical Axis Technology</h4>
+                        <p class="text-slate-600 mb-6">
+                            Legacy designs fail in turbulent, low-speed environments. Our architecture utilizes <strong>Omni-Directional Guide Vanes (ODGV)</strong> to create a localized Venturi effect. This passively accelerates ambient free-stream wind directly into the generation core.
+                        </p>
+                        <ul class="space-y-4 mb-6">
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 mr-3 mt-1"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg></span>
+                                <span class="text-sm text-slate-700"><strong>Localized Venturi Effect:</strong> Mechanically forces air acceleration prior to blade contact.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 mr-3 mt-1"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg></span>
+                                <span class="text-sm text-slate-700"><strong>Shrouded Stator Shields:</strong> Actively protect retreating blades from negative wind drag, preserving forward momentum.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="order-1 lg:order-2 grid grid-cols-2 gap-4">
+                        <div class="bg-white p-2 rounded-sm border border-slate-200 shadow-sm flex items-center justify-center">
+                            <img src="BiSolar Hybrid Wireframe CAD 2.png" alt="BiSolar Wireframe CAD" class="w-full h-auto object-contain">
+                        </div>
+                        <div class="bg-white p-2 rounded-sm border border-slate-200 shadow-sm flex items-center justify-center">
+                            <img src="BiSolar Hybrid CAD 1.png" alt="BiSolar Hardware Render" class="w-full h-auto object-contain">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pillar 2 -->
+            <div>
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                    <div class="grid grid-cols-1 gap-4">
+                        <div class="bg-white p-2 rounded-sm border border-slate-200 shadow-sm flex items-center justify-center">
+                            <img src="BiSolar Dome.png" alt="Patent-pending BiSolar Dome" class="w-full h-auto object-contain">
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="text-2xl font-bold text-navy-900 mb-4">Pillar 2: Storage-Less Torque Injection</h4>
+                        <p class="text-slate-600 mb-6">
+                            The patent-pending BiSolar Dome acts as both an aerodynamic cowling and the system's power initiator. By bypassing chemical storage entirely, the system achieves instant electromechanical responsiveness.
+                        </p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 mr-3 mt-1"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg></span>
+                                <span class="text-sm text-slate-700"><strong>Active Motoring:</strong> Advanced <strong>1200V Silicon Carbide (SiC)</strong> power electronics direct live solar DC power instantaneously into the bidirectional generator.</span>
+                            </li>
+                            <li class="flex items-start">
+                                <span class="text-emerald-500 mr-3 mt-1"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg></span>
+                                <span class="text-sm text-slate-700"><strong>Overcoming Dead Band:</strong> The generator acts temporarily as a starter motor, mechanically forcing the rotor through the aerodynamic dead band until lift is established.</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 4: The Proof (LCOE, ROI & Energy Farm Potential) -->
+    <section id="proof" class="py-24 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-sm font-bold tracking-widest text-navy-900 uppercase mb-3">Financial Proof</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-navy-900 mb-4">Scalability & Validated LCOE</h3>
+                <p class="text-slate-600">Eliminating the requirement for BESS capital expenditures via a direct DC-coupled architecture fundamentally restructures the unit economics of localized generation.</p>
+            </div>
+
+            <!-- Metrics Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+                <div class="bg-navy-900 rounded-sm p-8 text-white relative overflow-hidden">
+                    <div class="absolute top-0 right-0 p-4 opacity-10">
+                        <svg class="w-24 h-24" fill="currentColor" viewBox="0 0 20 20"><path d="M2 11a1 1 0 011-1h2a1 1 0 011 1v5a1 1 0 01-1 1H3a1 1 0 01-1-1v-5zM8 7a1 1 0 011-1h2a1 1 0 011 1v9a1 1 0 01-1 1H9a1 1 0 01-1-1V7zM14 4a1 1 0 011-1h2a1 1 0 011 1v12a1 1 0 01-1 1h-2a1 1 0 01-1-1V4z"></path></svg>
+                    </div>
+                    <h4 class="text-sm text-slate-400 font-bold uppercase tracking-wider mb-2">Performance Output</h4>
+                    <div class="flex items-end mb-2">
+                        <span class="text-4xl md:text-5xl font-bold text-emerald-400">+30% to 40%</span>
+                    </div>
+                    <p class="text-slate-300 text-sm">Increase in Annual Energy Production (AEP) vs. standalone legacy turbines due to dual-source capture and low-wind utilization.</p>
+                </div>
+                
+                <div class="bg-white border border-slate-200 shadow-sm rounded-sm p-8">
+                    <h4 class="text-sm text-slate-500 font-bold uppercase tracking-wider mb-2">Operational Threshold</h4>
+                    <div class="flex items-end mb-2">
+                        <span class="text-4xl md:text-5xl font-bold text-navy-900 line-through text-slate-300 mr-4">4.5</span>
+                        <span class="text-4xl md:text-5xl font-bold text-solar-500">2.5 m/s</span>
+                    </div>
+                    <p class="text-slate-600 text-sm">Solar-boosted torque injection lowers the mandatory cut-in wind speed, radically increasing the turbine's capacity factor in Class 3 urban wind sites.</p>
+                </div>
+            </div>
+
+            <!-- Table Comparison & Expanded Image -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-stretch">
+                
+                <div class="overflow-x-auto border border-slate-200 rounded-sm flex flex-col justify-center">
+                    <table class="w-full text-left border-collapse h-full">
+                        <thead>
+                            <tr class="bg-slate-50 text-navy-900 border-b border-slate-200">
+                                <th class="p-4 text-sm font-bold uppercase">Metric</th>
+                                <th class="p-4 text-sm font-bold uppercase text-slate-500">Legacy Architecture</th>
+                                <th class="p-4 text-sm font-bold uppercase text-emerald-600">BiSolar Hybrid</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-sm text-slate-700">
+                            <tr class="border-b border-slate-200">
+                                <td class="p-4 font-semibold text-navy-900">Energy Storage</td>
+                                <td class="p-4">Heavy Chemical Batteries (BESS)</td>
+                                <td class="p-4 font-bold text-emerald-600 bg-emerald-50">Storage-less DC (Direct Coupled)</td>
+                            </tr>
+                            <tr class="border-b border-slate-200">
+                                <td class="p-4 font-semibold text-navy-900">Maintenance OPEX</td>
+                                <td class="p-4">High Mechanical Wear (Gearboxes)</td>
+                                <td class="p-4 font-bold text-emerald-600 bg-emerald-50">Near-Zero Solid-State Electronic</td>
+                            </tr>
+                            <tr class="border-b border-slate-200">
+                                <td class="p-4 font-semibold text-navy-900">Cut-in Speed</td>
+                                <td class="p-4">4.5 m/s</td>
+                                <td class="p-4 font-bold text-emerald-600 bg-emerald-50">2.5 m/s</td>
+                            </tr>
+                            <tr>
+                                <td class="p-4 font-semibold text-navy-900">Generation Profile</td>
+                                <td class="p-4">Single Source (Intermittent)</td>
+                                <td class="p-4 font-bold text-emerald-600 bg-emerald-50">Dual Source (24/7 Grid Stabilized)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Expanded Coastal Image matching the height of the table -->
+                <div class="rounded-sm overflow-hidden border border-slate-200 shadow-sm relative group min-h-[300px]">
+                    <img src="Hybrid on Breakwater 260307.png" alt="Coastal Energy Farm Potential" class="absolute inset-0 w-full h-full object-cover transition duration-700 group-hover:scale-105">
+                    <div class="absolute bottom-0 left-0 right-0 bg-navy-900/80 p-4 backdrop-blur-sm border-t border-navy-700">
+                        <span class="text-sm text-white font-semibold block tracking-wide">Utility-Scale / Coastal Implementation</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Section 5: Environmental Stewardship -->
+    <section id="esg" class="py-24 bg-navy-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5">
+                    <img src="BiSolar Hybrid Energy Tree.png" alt="Ecological Harmony Render" class="w-full h-auto rounded-sm object-contain bg-navy-800/50 p-4 border border-navy-700">
+                </div>
+                
+                <div class="lg:col-span-7">
+                    <h2 class="text-sm font-bold tracking-widest text-emerald-400 uppercase mb-3">Environmental Impact Data</h2>
+                    <h3 class="text-3xl md:text-4xl font-bold text-white mb-10">Extreme Ecological Harmony.</h3>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                        <!-- Card 1 -->
+                        <div class="bg-navy-800 border border-navy-700 p-6 rounded-sm">
+                            <div class="w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center mb-4 text-emerald-400">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"></path></svg>
+                            </div>
+                            <h4 class="text-lg font-bold text-white mb-2">Avian Safe</h4>
+                            <p class="text-sm text-slate-400">
+                                Strictly bird-safe Vertical Axis design. The omni-directional shroud and high-solidity rotor geometry completely mitigate the avian mortality associated with traditional high-speed blade tips.
+                            </p>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="bg-navy-800 border border-navy-700 p-6 rounded-sm">
+                            <div class="w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center mb-4 text-emerald-400">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z"></path></svg>
+                            </div>
+                            <h4 class="text-lg font-bold text-white mb-2">Low Acoustic Profile</h4>
+                            <p class="text-sm text-slate-400">
+                                Extreme structural rigidity yields a near-zero acoustic footprint. Eliminates the disruptive low-frequency vibration and noise pollution that halts urban zoning approvals.
+                            </p>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="bg-navy-800 border border-navy-700 p-6 rounded-sm">
+                            <div class="w-10 h-10 rounded-full bg-emerald-500/20 flex items-center justify-center mb-4 text-emerald-400">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <h4 class="text-lg font-bold text-white mb-2">Minimal Footprint</h4>
+                            <p class="text-sm text-slate-400">
+                                Stackable, modular architecture provides minimal land disruption per kilowatt-hour generated, maximizing spatial efficiency for commercial rooftop or agricultural micro-grids.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 6: Call to Action -->
+    <section id="cta" class="py-24 bg-white text-center">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <img src="Logo Hyrbid Energy.png" alt="BiSolar Hybrid Logo" class="h-28 w-auto mx-auto mb-8">
+            <h2 class="text-3xl md:text-5xl font-bold text-navy-900 mb-6 tracking-tight">
+                Join the Renewable Revolution.
+            </h2>
+            <p class="text-xl text-slate-600 mb-10 max-w-2xl mx-auto">
+                Delivering localized, resilient power for the 24/7 Green Grid. 
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="mailto:jrspooner@gmail.com" class="w-full sm:w-auto bg-navy-900 hover:bg-navy-800 text-white px-8 py-4 rounded-sm font-semibold text-lg transition-colors flex items-center justify-center">
+                    <svg class="w-5 h-5 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    jrspooner@gmail.com
+                </a>
+                <a href="#executive-summary" class="w-full sm:w-auto bg-slate-100 hover:bg-slate-200 text-navy-900 border border-slate-200 px-8 py-4 rounded-sm font-semibold text-lg transition-colors">
+                    Review Pitch Deck
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-navy-900 border-t border-navy-800 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col md:flex-row justify-between items-center">
+            <p class="text-slate-500 text-sm mb-4 md:mb-0">
+                &copy; 2026 Hybrid Renewable Energy Systems. Confidential Investor Briefing.
+            </p>
+            <div class="text-slate-500 text-sm flex space-x-4">
+                <span>Direct DC-Coupled Architecture</span>
+                <span>•</span>
+                <span>Patent-Pending Technology</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Navigation Script -->
+    <script>
+        // Minimal script to add background opacity to navbar on scroll
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 20) {
+                nav.classList.add('shadow-lg');
+            } else {
+                nav.classList.remove('shadow-lg');
+            }
+        });
+    </script>
+</body>
+</html>
+```
